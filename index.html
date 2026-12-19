@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LifePilot AI 智慧生活規劃助理">
+<title>LifePilot AI｜智慧生活規劃助理</title>
+<style>
+:root{--bg:#f5f4ee;--paper:#fffefa;--ink:#292a25;--muted:#77786e;--line:#dfded4;--olive:#73785d;--olive2:#e9eadf;--clay:#ad7057;--clay2:#f2e7e0;--green:#526c5b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.7}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}nav{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;letter-spacing:-.03em}.logo i{font-style:normal;color:var(--olive);margin-right:9px}.navtag{font-size:11px;color:var(--muted)}
+.hero{padding:70px 0 58px;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}
+.kicker,.overline{font-size:10px;letter-spacing:.16em;font-weight:800;color:var(--olive)}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.15;letter-spacing:-.06em;margin:15px 0 20px}h1 em{font-style:normal;color:var(--olive)}
+.lead{color:#66675e;max-width:520px;font-size:15px}.hero-note{font-size:11px;color:var(--muted);margin-top:24px}
+.preview{background:var(--paper);border:1px solid var(--line);padding:22px;border-radius:4px;box-shadow:0 18px 50px #37382b0b}
+.preview-head{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;font-size:13px;font-weight:700}.live{font-size:10px;color:var(--green);background:#e7eee7;padding:3px 9px;border-radius:20px}
+.minirow{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #eeede6;font-size:12px}.time{width:54px;color:var(--muted);font-variant-numeric:tabular-nums}.minirow small{display:block;color:var(--muted);font-size:10px}
+section{padding:55px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:23px}
+h2{font-size:28px;letter-spacing:-.04em;margin:5px 0}.sectiondesc{font-size:12px;color:var(--muted);max-width:400px}
+.workflow{display:grid;grid-template-columns:1fr 35px 1fr;gap:12px;align-items:stretch}.step{padding:23px;background:var(--olive2)}.step.two{background:var(--clay2)}.step small{font-size:10px;letter-spacing:.13em;color:var(--olive);font-weight:800}.step.two small{color:var(--clay)}.step h3{margin:5px 0;font-size:21px}.step p,.step li{font-size:12px;color:#66675e}.step ul{padding-left:18px}.arrow{display:grid;place-items:center;color:var(--muted);font-size:22px}
+.demo{display:grid;grid-template-columns:.85fr 1.15fr;gap:14px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);padding:21px;border-radius:4px}
+.panel h3{margin:0 0 4px;font-size:16px}.hint{font-size:11px;color:var(--muted);margin:0 0 14px}
+textarea{width:100%;min-height:175px;resize:vertical;background:#fbfaf5;border:1px solid var(--line);padding:13px;font:13px/1.7 inherit;color:var(--ink);outline:none}textarea:focus{border-color:var(--olive)}
+.examples{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 15px}.examples button{font:11px inherit;background:transparent;border:1px solid var(--line);padding:6px 9px;color:var(--muted);cursor:pointer}
+.run{width:100%;border:0;background:var(--olive);color:white;padding:13px;font-weight:700;cursor:pointer}.run:disabled{opacity:.55;cursor:wait}
+.status{font-size:11px;color:var(--muted);margin-top:10px;min-height:20px}.status.error{color:#a34e3e}
+.outputs{display:grid;gap:12px}.output{background:var(--paper);border:1px solid var(--line);padding:20px;min-height:150px}.output h3{font-size:15px;margin:0 0 12px}.result{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;color:#45463f}.placeholder{color:#99998f;font-size:12px}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:48px 0}.preview{transform:none}.workflow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:22px}.demo{grid-template-columns:1fr}.sectionhead{display:block}.sectiondesc{margin-top:8px}}
+</style></head>
+<body>
+<div class="wrap">
+<nav><div class="logo"><i>◉</i>LifePilot AI</div><div class="navtag">智慧生活規劃助理 · AI 實際運作版</div></nav>
+<header class="hero">
+<div><div class="kicker">YOUR EVERYDAY PLANNING PARTNER</div><h1>把生活排好，<br><em>把時間留給重要的事。</em></h1>
+<p class="lead">輸入課業、運動、工作、社交與生活雜事。LifePilot 會先拆解任務，再由第二階段 AI 排出可執行的時間表。</p>
+<p class="hero-note">由 Groq AI 驅動 · Planner → Scheduler 雙階段規劃</p></div>
+<div class="preview"><div class="preview-head"><span>LifePilot · 今日規劃流程</span><span class="live">AI READY</span></div>
+<div class="minirow"><span class="time">01</span><div><b>理解你的需求</b><small>讀取任務、期限與固定時段</small></div></div>
+<div class="minirow"><span class="time">02</span><div><b>Planner 任務分析</b><small>拆解活動、估時、找出衝突</small></div></div>
+<div class="minirow"><span class="time">03</span><div><b>Scheduler 行程安排</b><small>生成時間表、待辦與調整建議</small></div></div>
+</div></header>
+<section><div class="sectionhead"><div><div class="overline">TWO-STAGE AGENT</div><h2>先理解，再安排</h2></div><p class="sectiondesc">兩個階段分別呼叫 AI，讓任務分析與時間安排各自專注，降低遺漏與時間衝突。</p></div>
+<div class="workflow"><article class="step"><small>STAGE 01 · PLANNER</small><h3>任務分析</h3><p>把自然語言轉成清楚的任務資訊。</p><ul><li>列出所有活動與期限</li><li>估計所需時間（標示 AI 預估）</li><li>判斷優先順序與可能衝突</li></ul></article><div class="arrow">→</div><article class="step two"><small>STAGE 02 · SCHEDULER</small><h3>行程生成</h3><p>根據原始需求與分析結果，安排可執行的日程。</p><ul><li>依時間順序安排活動</li><li>產生完整待辦清單</li><li>說明安排理由與注意事項</li></ul></article></div></section>
+<section id="try"><div class="sectionhead"><div><div class="overline">TRY LIFEPILOT</div><h2>開始規劃你的生活</h2></div><p class="sectiondesc">描述你想完成的事，以及已經確定的時間。按下按鈕後，後端會實際呼叫 Groq AI。</p></div>
+<div class="demo"><div class="panel"><h3>描述你的生活需求</h3><p class="hint">越清楚提供時間、期限與活動，規劃結果越準確。</p>
+<textarea id="request" placeholder="例如：明天 9:00–12:00 上課，下午想健身一小時，還要去超市買生活用品，晚上 19:00 跟朋友聚餐。"></textarea>
+<div class="examples"><button type="button" data-example="明天 9:00 到 12:00 上課，下午想健身一小時，還要買生活用品，晚上 19:00 跟朋友聚餐。">課業＋運動</button><button type="button" data-example="週六要完成兩小時報告、打掃房間、去超市買菜，下午 15:00 到 17:00 要打工。">工作＋雜事</button><button type="button" data-example="明天 14:00 到 17:00 有課，但 14:30 又約了朋友吃飯，另外想運動一小時，請幫我找出衝突。">時間衝突</button></div>
+<button class="run" id="run">✦ 讓 AI 幫我規劃</button><div class="status" id="status">狀態：等待輸入</div></div>
+<div class="outputs"><div class="output"><h3>01 ／ Planner 任務分析</h3><div class="result placeholder" id="planner">AI 分析結果會顯示在這裡。</div></div><div class="output"><h3>02 ／ Scheduler 建議行程</h3><div class="result placeholder" id="schedule">AI 產生的完整行程會顯示在這裡。</div></div></div></div>
+</section>
+<footer>LifePilot AI｜智慧生活規劃 Agent。所有時間表均為 AI 建議，請依實際情況確認；本服務不會自動建立行事曆或發送提醒。</footer>
+</div>
+<script>
+const requestBox=document.getElementById('request'), runBtn=document.getElementById('run'), statusBox=document.getElementById('status');
+document.querySelectorAll('[data-example]').forEach(b=>b.addEventListener('click',()=>requestBox.value=b.dataset.example));
+runBtn.addEventListener('click',async()=>{
+ const request=requestBox.value.trim();
+ if(!request){statusBox.textContent='請先輸入想安排的活動。';statusBox.className='status error';return;}
+ runBtn.disabled=true;runBtn.textContent='AI 正在分析與安排…';statusBox.className='status';statusBox.textContent='Planner 分析中，接著會交由 Scheduler 產生行程…';
+ document.getElementById('planner').textContent='AI 正在分析任務…';document.getElementById('planner').className='result';
+ document.getElementById('schedule').textContent='等待 Planner 完成…';document.getElementById('schedule').className='result';
+ try{
+  const res=await fetch('/api/plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({request})});
+  const data=await res.json();
+  if(!res.ok)throw new Error(data.error||'伺服器發生錯誤');
+  document.getElementById('planner').textContent=data.planner;
+  document.getElementById('schedule').textContent=data.schedule;
+  statusBox.textContent='完成：已執行 Planner → Scheduler 兩階段 AI 流程。';
+ }catch(err){
+  statusBox.className='status error';statusBox.textContent='執行失敗：'+err.message;
+  document.getElementById('planner').textContent='請確認後端伺服器已啟動，且 GROQ_API_KEY 已設定。';
+  document.getElementById('schedule').textContent='尚未產生行程。';
+ }finally{runBtn.disabled=false;runBtn.textContent='✦ 讓 AI 幫我規劃';}
+});
+</script></body></html>
